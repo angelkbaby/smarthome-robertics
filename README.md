@@ -1,4 +1,4 @@
-# Vishnu's Portfolio
+# angel's Portfolio
 
 A personal student developer portfolio built with HTML, CSS and JavaScript.
 
