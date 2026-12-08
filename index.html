@@ -1,240 +1,132 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Robotics Lab | Angel k Baby</title>
-
-<style>
-
-body{
-font-family: Arial, Helvetica, sans-serif;
-margin:0;
-background:#0f172a;
-color:white;
-}
-
-/* HEADER */
-
-header{
-padding:25px;
-background:#020617;
-text-align:center;
-border-bottom:2px solid #1e293b;
-}
-
-header h1{
-font-size:32px;
-}
-
-header p{
-color:#94a3b8;
-}
-
-/* SIDEBAR */
-
-.sidebar{
-position:fixed;
-top:0;
-left:0;
-height:100%;
-width:230px;
-background:#020617;
-padding-top:40px;
-border-right:2px solid #1e293b;
-}
-
-.sidebar a{
-display:block;
-color:#cbd5f5;
-padding:14px 20px;
-text-decoration:none;
-font-weight:bold;
-}
-
-.sidebar a:hover{
-background:#1e293b;
-}
-
-/* MAIN */
-
-.main{
-margin-left:230px;
-padding:40px;
-}
-
-/* DASHBOARD */
-
-.dashboard{
-display:flex;
-gap:20px;
-margin-top:20px;
-}
-
-.box{
-flex:1;
-background:#1e293b;
-padding:25px;
-border-radius:10px;
-text-align:center;
-}
-
-.box h2{
-font-size:35px;
-}
-
-/* TASK CARDS */
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-margin-top:30px;
-}
-
-.card{
-background:#1e293b;
-padding:25px;
-border-radius:10px;
-transition:0.3s;
-box-shadow:0 6px 15px rgba(0,0,0,0.3);
-}
-
-.card:hover{
-transform:translateY(-5px);
-}
-
-button{
-margin-top:10px;
-background:#3b82f6;
-border:none;
-color:white;
-padding:10px 18px;
-border-radius:6px;
-cursor:pointer;
-font-size:14px;
-}
-
-button:hover{
-background:#2563eb;
-}
-
-footer{
-margin-top:40px;
-text-align:center;
-color:#94a3b8;
-border-top:1px solid #1e293b;
-padding-top:20px;
-}
-
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vishnu's student developer portfolio">
+  <title>Vishnu | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="header">
+    <a class="logo" href="#home">V<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#activities">Class Activities</a>
+      <a href="#projects">Projects</a><a href="#odin">The Odin Project</a>
+      <a href="#homework">Homework</a><a href="#ai-project">AI Project</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<div class="sidebar">
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Vishnu <span>Payyanadan</span></h1>
+        <h2>Computer Science Student <span class="accent">·</span> Aspiring Developer</h2>
+        <p class="intro">I’m a student at Riga Technical University, interested in software development, web technologies and artificial intelligence. I’m learning by building projects and improving my skills step by step.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="socials"><a href="https://github.com/vishnupreeth" target="_blank" rel="noreferrer">GitHub ↗</a><span>·</span><a href="#contact">Email</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="orb"></div>
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <pre><span class="pink">const</span> developer = {
+  name: <span class="green">"Vishnu"</span>,
+  location: <span class="green">"Latvia"</span>,
+  interests: [
+    <span class="green">"Web development"</span>,
+    <span class="green">"Programming"</span>,
+    <span class="green">"AI applications"</span>
+  ],
+  mindset: <span class="green">"Always learning"</span>
+};</pre>
+        </div>
+        <p class="floating-tag">✦ Building skills, one project at a time</p>
+      </div>
+    </section>
 
-<a href="#">🏠 Home</a> <a href="#project">💡 Smart Home IoT</a> <a href="#task1">🚗 Task 1</a> <a href="#task2">🌓 Task 2</a> <a href="#task3">💡 Task 3</a>
+    <section class="section" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="panel"><h3>A little introduction</h3><p>I’m Vishnu, a Computer Science student at Riga Technical University (RTU), Latvia. I enjoy learning how technology works and turning ideas into practical projects.</p><p>This portfolio documents my coursework, practical activities, personal projects and progress as I learn web development and AI technologies.</p></div>
+        <div class="facts">
+          <div class="fact"><span>🎓</span><div><b>Education</b><small>Riga Technical University</small></div></div>
+          <div class="fact"><span>📍</span><div><b>Based in</b><small>Riga, Latvia</small></div></div>
+          <div class="fact"><span>💡</span><div><b>Interests</b><small>Web development · AI · Software</small></div></div>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <section class="section" id="education">
+      <p class="eyebrow">MY LEARNING JOURNEY</p><h2 class="section-title">Education</h2>
+      <article class="panel timeline"><span class="timeline-dot"></span><p class="eyebrow">CURRENT STUDIES</p><h3>Riga Technical University (RTU)</h3><p>Computer Science student · Riga, Latvia</p><p class="muted">Add your programme name, study start year and expected graduation year here.</p></article>
+    </section>
 
-<div class="main">
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skill-grid">
+        <div class="skill">HTML <small>Learning / coursework</small></div><div class="skill">CSS <small>Learning / coursework</small></div>
+        <div class="skill">JavaScript <small>To be updated</small></div><div class="skill">Java <small>Coursework</small></div>
+        <div class="skill">Python <small>Coursework</small></div><div class="skill">C / C++ <small>Coursework</small></div>
+        <div class="skill">SQL <small>Coursework</small></div><div class="skill">Git & GitHub <small>Learning</small></div>
+      </div>
+      <p class="note">Edit these skill labels to match what you have actually studied and can demonstrate.</p>
+    </section>
 
-<header>
+    <section class="section" id="activities">
+      <p class="eyebrow">UNIVERSITY WORK</p><h2 class="section-title">Class <span>Activities</span></h2>
+      <div class="panel table-wrap"><table><thead><tr><th>Date</th><th>Subject / Activity</th><th>What I did</th><th>Evidence</th></tr></thead>
+      <tbody><tr><td>Add date</td><td>HTML practical</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr>
+      <tr><td>Add date</td><td>Programming lab</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr>
+      <tr><td>Add date</td><td>Database practical</td><td>Describe the task you completed.</td><td><a href="#contact">Add link</a></td></tr></tbody></table></div>
+      <p class="note">Replace the sample rows with your real practical tasks and dates.</p>
+    </section>
 
-<h1>Robotics Lab Portfolio</h1>
+    <section class="section" id="projects">
+      <p class="eyebrow">THINGS I'VE BUILT</p><h2 class="section-title">Past <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project panel"><div class="project-icon">⌁</div><p class="eyebrow">ARDUINO · EMBEDDED SYSTEMS</p><h3>Radar / Distance Detection System</h3><p>A coursework project exploring distance measurement with an ultrasonic sensor, servo motor and visual/audio feedback.</p><div class="tags"><span>Arduino</span><span>Ultrasonic sensor</span><span>Servo</span></div><a href="#contact">Add presentation / report ↗</a></article>
+        <article class="project panel"><div class="project-icon">⌘</div><p class="eyebrow">WEB DEVELOPMENT</p><h3>Web Practical Projects</h3><p>Add a description of your HTML and CSS practical work, including screenshots and source-code links.</p><div class="tags"><span>HTML</span><span>CSS</span></div><a href="#contact">Add project files ↗</a></article>
+        <article class="project panel"><div class="project-icon">▤</div><p class="eyebrow">UNIVERSITY COURSEWORK</p><h3>Programming & Database Labs</h3><p>Showcase selected programming, SQL, operating systems or networking assignments.</p><div class="tags"><span>Programming</span><span>SQL</span></div><a href="#contact">Add project files ↗</a></article>
+      </div>
+    </section>
 
-<p>Angel K Baby | ROBOTICS2003</p>
+    <section class="section" id="odin">
+      <p class="eyebrow">SELF-DIRECTED LEARNING</p><h2 class="section-title">The Odin <span>Project</span></h2>
+      <p class="section-lead">Use each course card to document your learning notes, practical exercises, presentation and voice recording.</p>
+      <div class="course-grid">
+        <article class="panel course"><span>01</span><h3>Intermediate HTML and CSS</h3><p>Course overview, topics learned and completed practical work.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>02</span><h3>Open Course</h3><p>Add the correct course title, overview and practical exercises.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>03</span><h3>JavaScript</h3><p>Document JavaScript concepts, exercises and completed projects.</p><a href="#contact">Add course materials ↗</a></article>
+        <article class="panel course"><span>04</span><h3>Advanced HTML and CSS</h3><p>Document advanced topics, practical work and final outcomes.</p><a href="#contact">Add course materials ↗</a></article>
+      </div>
+    </section>
 
-</header>
+    <section class="section" id="homework">
+      <p class="eyebrow">PRACTICE & ASSIGNMENTS</p><h2 class="section-title">Home<span>work</span></h2>
+      <div class="panel"><p>Add each homework task with its title, short explanation, answer, code and output. You can link to a GitHub folder, PDF, presentation or Google Drive file.</p><div class="homework-row"><b>Homework title</b><span class="muted">Add subject and date</span><a href="#contact">Add answer / code ↗</a></div></div>
+    </section>
 
-<h2>Welcome to Robotics Lab 👋</h2>
+    <section class="section" id="ai-project">
+      <p class="eyebrow">IDEA IN DEVELOPMENT</p><h2 class="section-title">AI <span>Project</span></h2>
+      <article class="panel ai-panel"><div class="project-icon">✳</div><div><h3>AI Student Study Companion</h3><p>A proposed assistant that helps students understand uploaded study materials, generate summaries and create practice questions. This is a project idea, not a completed project yet.</p><div class="tags"><span>Python</span><span>LLM</span><span>RAG</span><span>Web app</span></div></div></article>
+    </section>
 
-<p>This portfolio shows my Arduino robotics simulations and IoT projects created using Wokwi.</p>
-
-<div class="dashboard">
-
-<div class="box">
-<h2>1</h2>
-<p>Project</p>
-</div>
-
-<div class="box">
-<h2>3</h2>
-<p>Tasks</p>
-</div>
-
-</div>
-
-<h2 id="project" style="margin-top:40px;">💡 Smart Home IoT Project</h2>
-
-<div class="card">
-
-<p>
-Smart Home IoT system that automatically controls lights and appliances using sensors and Arduino.
-</p>
-
-<a href="https://wokwi.com/projects/457664918023359489" target="_blank">
-<button>Open Simulation</button>
-</a>
-
-</div>
-
-<h2 style="margin-top:40px;">Robotics Tasks</h2>
-
-<div class="grid">
-
-<div class="card" id="task1">
-
-<h3>🚗 Task 1 – Basic Output Control</h3>
-
-<p>LED indicator system using Arduino.</p>
-
-<a href="https://wokwi.com/projects/457668926623284225" target="_blank">
-<button>Open Simulation</button>
-</a>
-
-</div>
-
-<div class="card" id="task2">
-
-<h3>🌓 Task 2 – Variable Control System</h3>
-
-<p>LED brightness automatically changes depending on surrounding light using LDR sensor.</p>
-
-<a href="https://wokwi.com/projects/457495083893715969" target="_blank">
-<button>Open Simulation</button>
-</a>
-
-</div>
-
-<div class="card" id="task3">
-
-<h3>💡 Task 3 – User Interaction</h3>
-
-<p>Push button allows the user to manually control the LED.</p>
-
-<a href="https://wokwi.com/projects/457669740973780993" target="_blank">
-<button>Open Simulation</button>
-</a>
-
-</div>
-
-</div>
-
-<footer>
-
-<p>© 2026 Angel k Baby | Robotics Lab</p>
-
-</footer>
-
-</div>
-
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="panel contact-panel"><h3>Have a project or opportunity?</h3><p>You can find me on GitHub or contact me by email.</p><a class="button primary" href="https://github.com/vishnupreeth" target="_blank" rel="noreferrer">Visit my GitHub ↗</a><p class="note">Add your preferred public email and LinkedIn profile before publishing.</p></div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Vishnu Payyanadan · Built with HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
 </body>
-
 </html>
